@@ -1,0 +1,9 @@
+STUDENT PROFILE
+----------------------------------
+Name: Lakshay Shukla
+Roll No: 2501660031
+Course: BCA (Cybersecurity)
+University: K.R. Mangalam University
+City: Delhi
+Age: 18
+Hobby: Studying
